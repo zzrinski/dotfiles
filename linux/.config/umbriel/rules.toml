@@ -32,7 +32,7 @@ default_floating = true
 [[window_rule]]
 match.app_id = "steam_app|gamescope"
 default_fullscreen = true
-default_focused = false
+default_floating = false
 default_workspace = 3
 
 [[window_rule]]

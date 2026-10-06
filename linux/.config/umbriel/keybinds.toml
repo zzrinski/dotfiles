@@ -21,8 +21,8 @@
 
 "Mod+X" = "spawn:~/.scripts/autoclick.sh"
 
-"Mod+Z" = "screencast-set-output"
-"Mod+Shift+Z" = "screencast-set-window"
+"Mod+Z" = "screencast-set-window"
+"Mod+Shift+Z" = "screencast-set-output"
 "Mod+Ctrl+Z" = "screencast-clear"
 
 "Mod+Space" = "spawn:~/.scripts/apps/spotify/play-pause.sh"
