@@ -40,7 +40,7 @@ mode = "3440x1440@143.975"
 vrr = "fullscreen"
 workspaces = 5
 direct_scanout = true       # false forces composition on this output
-tearing = true              # allow eligible fullscreen clients to request tearing
+tearing = false              # allow eligible fullscreen clients to request tearing
 hdr = "auto"                # "off", "on", metadata-driven "auto", or any-app "fullscreen"
 enabled = true              # false removes it; re-enabling restores windows, layout, active workspace, and taskbar entries
 
