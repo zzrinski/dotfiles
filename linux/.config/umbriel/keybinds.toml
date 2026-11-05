@@ -2,12 +2,12 @@
 
 [keybinds]
 "Mod+Tab" = { action = "overview-toggle", repeat = false }
-"Mod+Escape" = { action = "spawn:noctalia msg panel-open session", repeat = false }
+"Mod+Escape" = { action = "spawn noctalia msg panel-open session", repeat = false }
 "Mod+Q" = { action = "window-close", repeat = false }
 "Ctrl+Alt+Delete" = { action = "session-quit", repeat = false }
 
-"Mod+Return" = { action = "spawn:kitty", repeat = false }
-"Mod+D" = { action = "spawn:noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+D" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 
 "Mod+Shift+F" = "window-toggle-fullscreen"
 "Mod+Ctrl+F" = "window-cycle-primary-extent"
@@ -16,16 +16,16 @@
 "Mod+Shift+P" = "window-focus-switch-floating"
 "Mod+P" = "window-toggle-pinned"
 
-"Mod+S" = "spawn:noctalia msg screenshot-region"
-"Mod+Shift+S" = "spawn:~/.scripts/apps/gsr/capture.sh"
+"Mod+S" = "spawn noctalia msg screenshot-region"
+"Mod+Shift+S" = "spawn ~/.scripts/apps/gsr/capture.sh"
 
-"Mod+X" = "spawn:~/.scripts/autoclick.sh"
+"Mod+X" = "spawn ~/.scripts/autoclick.sh"
 
 "Mod+Z" = "screencast-set-window"
 "Mod+Shift+Z" = "screencast-set-output"
 "Mod+Ctrl+Z" = "screencast-clear"
 
-"Mod+Space" = "spawn:~/.scripts/apps/spotify/play-pause.sh"
+"Mod+Space" = "spawn ~/.scripts/apps/spotify/play-pause.sh"
 
 "Mod+H" = "window-focus-left"
 "Mod+L" = "window-focus-right"
@@ -48,14 +48,14 @@
 "Mod+Shift+A" = "column-move-to-first"
 "Mod+Shift+E" = "column-move-to-last"
 
-"Mod+1" = "workspace-switch:1"
-"Mod+2" = "workspace-switch:2"
-"Mod+3" = "workspace-switch:3"
-"Mod+4" = "workspace-switch:4"
-"Mod+5" = "workspace-switch:5"
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
 
-"Mod+Shift+1" = "column-move-to-workspace:1"
-"Mod+Shift+2" = "column-move-to-workspace:2"
-"Mod+Shift+3" = "column-move-to-workspace:3"
-"Mod+Shift+4" = "column-move-to-workspace:4"
-"Mod+Shift+5" = "column-move-to-workspace:5"
+"Mod+Shift+1" = "column-move-to-workspace 1"
+"Mod+Shift+2" = "column-move-to-workspace 2"
+"Mod+Shift+3" = "column-move-to-workspace 3"
+"Mod+Shift+4" = "column-move-to-workspace 4"
+"Mod+Shift+5" = "column-move-to-workspace 5"

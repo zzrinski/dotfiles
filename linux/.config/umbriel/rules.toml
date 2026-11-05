@@ -20,7 +20,7 @@ default_scrolling_column = "twin"
 default_workspace = 1
 
 [[window_rule]]
-match.app_id = "spotify|steam|heroic|org.prismlauncher.PrismLauncher"
+match.app_id = "spotify|steam|heroic|org.prismlauncher.PrismLauncher|robloxstudiobeta.exe"
 default_focused = false
 default_workspace = 2
 
