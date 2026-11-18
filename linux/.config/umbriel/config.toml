@@ -75,7 +75,7 @@ hide_when_typing = false        # hide after typing unless a pointer button is h
 hide_timeout_ms = 0             # 0-3600000, 0 disables hiding
 
 [input.focus]
-follows_mouse = true
+follows_mouse = "always"
 follows_mouse_max_scroll = 0
 
 # Security context rules (see docs/user/security.md) ----------------------
