@@ -8,6 +8,7 @@
 
 "Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod+D" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+W" = { action = "spawn luciole", repeat = false }
 
 "Mod+Shift+F" = "window-toggle-fullscreen"
 "Mod+Ctrl+F" = "window-cycle-primary-extent"
@@ -25,7 +26,7 @@
 "Mod+Shift+Z" = "screencast-set-output"
 "Mod+Ctrl+Z" = "screencast-clear"
 
-"Mod+Space" = "spawn ~/.scripts/apps/spotify/play-pause.sh"
+"Mod+Space" = "spawn playerctl -p spotify play-pause"
 
 "Mod+H" = "window-focus-left"
 "Mod+L" = "window-focus-right"
