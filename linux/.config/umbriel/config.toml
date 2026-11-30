@@ -12,6 +12,7 @@ files = [
 [general]
 autostart = [
     "noctalia -d",
+    "easyeffects --hide-window --service-mode",
     "brave",
     "kitty",
     "discord",
